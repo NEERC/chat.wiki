@@ -18,3 +18,8 @@ Comma delimited list of users. **halls** is an alias to list of all halls, **hal
 
 ### DESCRIPTION
 Description of the task
+
+### Examples
+**@todo halls Впустить участников**
+**@ok halls start НАЧАЛИ**
+**@todo halls end-60 Объявить заморозку**
